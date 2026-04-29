@@ -3,3 +3,6 @@
 /src/test/RegexTest.kt
 .DS_Store
 /production
+/build/
+/.gradle/
+/.kotlin/

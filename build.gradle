@@ -1,0 +1,51 @@
+plugins {
+    id 'org.jetbrains.kotlin.jvm' version '2.3.21'
+    id 'java'
+    id 'application'
+}
+
+group = 'com.wakeup'
+version = '1.0-SNAPSHOT'
+
+dependencies {
+    implementation 'org.jsoup:jsoup:1.12.1'
+    implementation 'com.google.code.gson:gson:2.8.6'
+    implementation 'com.github.doyaaaaaken:kotlin-csv-jvm:0.11.0'
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:6.0.3'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:6.0.3'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+kotlin {
+    jvmToolchain(21)
+}
+
+application {
+    mainClass = 'CourseAdapterSmokeAppKt'
+}
+
+sourceSets {
+    main {
+        kotlin {
+            srcDirs = ['src/main/java', 'src/main/kotlin']
+        }
+        java {
+            srcDirs = ['src/main/java']
+        }
+    }
+    test {
+        kotlin {
+            srcDirs = ['src/test/kotlin']
+        }
+    }
+}
+
+test {
+    useJUnitPlatform()
+}

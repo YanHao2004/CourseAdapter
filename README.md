@@ -12,13 +12,18 @@
 
 1. fork 本项目，git clone 到本地，用 IDEA 导入。
 
-1. 继承抽象类 `Parser`，重写它的 `generateCourseList` 方法。
+2. 命令行环境可直接使用 Gradle Wrapper：
 
-2. `Common` 中抽取了一些可能通用的解析函数，当然你也可以补充。
+   - `./gradlew test`：下载依赖、编译源码并运行冒烟测试。
+   - `./gradlew run`：运行不依赖本地隐私 HTML/CSV 文件的冒烟应用。
 
-3. 重写好函数后，新建一个测试的kt文件，如示例中的 `ZhengFangTest.kt`，你运行一下就懂了。
+3. 继承抽象类 `Parser`，重写它的 `generateCourseList` 方法。
 
-4. commit 进行 [Pull Request](http://www.ruanyifeng.com/blog/2017/07/pull_request.html)
+4. `Common` 中抽取了一些可能通用的解析函数，当然你也可以补充。
+
+5. 重写好函数后，新建一个测试的kt文件，如示例中的 `ZhengFangTest.kt`，你运行一下就懂了。
+
+6. commit 进行 [Pull Request](http://www.ruanyifeng.com/blog/2017/07/pull_request.html)
 
 ## 注意
 
